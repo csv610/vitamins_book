@@ -29,7 +29,7 @@ The book is organized into chapters covering:
 15. Selected references and further reading
 16. Glossary and abbreviations
 
-The source also includes extended study guides alongside the main chapters.
+Each chapter is written to stand on its own, with its own scope, definitions, safety context, and references. Recommendations are educational and should be checked against current local guidance.
 
 ## Build the PDF
 
@@ -50,8 +50,7 @@ latexmk -pdf vitamins.tex
 
 ```text
 vitamins.tex                        Main document and chapter order
-chapters/                           Chapter source files and study guides
-chapters/extended_study_guides.tex  Reusable extended-guide content
+chapters/                           Chapter and reference source files
 ```
 
 Build artifacts such as the PDF, auxiliary files, logs, and generated output are not intended as source files; the repository's `.gitignore` excludes common LaTeX artifacts and the `output/` directory.
