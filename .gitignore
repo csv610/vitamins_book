@@ -5,5 +5,6 @@
 *.out
 *.toc
 *.synctex.gz
+vitamins.pdf
 tmp/
 output/
